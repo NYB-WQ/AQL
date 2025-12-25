@@ -1,0 +1,17 @@
+aql-embedded-testing/
+├── core/                  # 核心算法模块（对应文档第3章）
+│   ├── aql_algorithm.py   # AQL算法核心实现（动态参数、奖励函数、Q表更新）
+│   └── test_environment.py# 嵌入式系统环境模拟（对应文档4.1节实验平台）
+├── experiments/           # 实验执行模块（对应文档第4章）
+│   ├── run_aql.py         # 单独运行AQL算法
+│   ├── run_baselines.py   # 运行传统QL、随机测试（基线对比）
+│   └── statistical_analysis.py  # ANOVA统计检验（对应文档p<0.01）
+├── results/               # 结果输出目录（自动生成）
+│   ├── aql_results.csv    # AQL单算法结果
+│   ├── comparison_results.csv  # 三算法对比结果
+│   └── plots/             # 可视化图表（对应文档图4-7）
+├── utils/                 # 工具函数
+│   ├── parameter_config.py# 文档Table 1参数配置（统一管理，避免硬编码）
+│   └── coverage_calculator.py  # 覆盖度计算（语句/分支/异常路径）
+├── requirements.txt       # 依赖库（精确版本，避免冲突）
+└── README.md              # 复现指南（含结果验证步骤）

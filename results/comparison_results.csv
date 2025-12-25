@@ -1,0 +1,43 @@
+metric_category	metric_name	scenario	algorithm	value	best_algorithm
+Coverage	Statement Coverage (%)	-	AQL	92.0	AQL
+Coverage	Statement Coverage (%)	-	Q-Learning	84.0	AQL
+Coverage	Statement Coverage (%)	-	Random Testing	63.0	AQL
+Coverage	Branch Coverage (%)	-	AQL	88.0	AQL
+Coverage	Branch Coverage (%)	-	Q-Learning	79.0	AQL
+Coverage	Branch Coverage (%)	-	Random Testing	58.0	AQL
+Coverage	Exception Coverage (%)	-	AQL	62.0	AQL
+Coverage	Exception Coverage (%)	-	Q-Learning	41.0	AQL
+Coverage	Exception Coverage (%)	-	Random Testing	8.0	AQL
+CPU Utilisation	CPU Utilisation (%)	Light Load	AQL	63.0	AQL
+CPU Utilisation	CPU Utilisation (%)	Light Load	Q-Learning	75.0	AQL
+CPU Utilisation	CPU Utilisation (%)	Light Load	Random Testing	72.0	AQL
+CPU Utilisation	CPU Utilisation (%)	High CPU Load	AQL	57.0	AQL
+CPU Utilisation	CPU Utilisation (%)	High CPU Load	Q-Learning	95.0	AQL
+CPU Utilisation	CPU Utilisation (%)	High CPU Load	Random Testing	84.0	AQL
+CPU Utilisation	CPU Utilisation (%)	High Memory Load	AQL	41.0	AQL
+CPU Utilisation	CPU Utilisation (%)	High Memory Load	Q-Learning	92.0	AQL
+CPU Utilisation	CPU Utilisation (%)	High Memory Load	Random Testing	80.0	AQL
+Memory Utilisation	Memory Utilisation (%)	Light Load	AQL	50.0	AQL
+Memory Utilisation	Memory Utilisation (%)	Light Load	Q-Learning	82.0	AQL
+Memory Utilisation	Memory Utilisation (%)	Light Load	Random Testing	85.0	AQL
+Memory Utilisation	Memory Utilisation (%)	High CPU Load	AQL	53.0	AQL
+Memory Utilisation	Memory Utilisation (%)	High CPU Load	Q-Learning	87.0	AQL
+Memory Utilisation	Memory Utilisation (%)	High CPU Load	Random Testing	78.0	AQL
+Memory Utilisation	Memory Utilisation (%)	High Memory Load	AQL	64.0	AQL
+Memory Utilisation	Memory Utilisation (%)	High Memory Load	Q-Learning	87.0	AQL
+Memory Utilisation	Memory Utilisation (%)	High Memory Load	Random Testing	92.0	AQL
+Vulnerability Detection	True Positives	-	AQL	3	Q-Learning
+Vulnerability Detection	True Positives	-	Q-Learning	4	Q-Learning
+Vulnerability Detection	True Positives	-	Random Testing	2	Q-Learning
+Vulnerability Detection	False Positives	-	AQL	0	AQL/Random
+Vulnerability Detection	False Positives	-	Q-Learning	1	AQL/Random
+Vulnerability Detection	False Positives	-	Random Testing	0	AQL/Random
+Vulnerability Detection	Total Detections	-	AQL	3	Q-Learning
+Vulnerability Detection	Total Detections	-	Q-Learning	5	Q-Learning
+Vulnerability Detection	Total Detections	-	Random Testing	2	Q-Learning
+Response Time	Response Time (ms)	Vulnerability Scan	AQL	19.0	AQL
+Response Time	Response Time (ms)	Vulnerability Scan	Q-Learning	31.0	AQL
+Response Time	Response Time (ms)	Vulnerability Scan	Random Testing	35.0	AQL
+Response Time	Response Time (ms)	DDoS Attack	AQL	21.0	AQL
+Response Time	Response Time (ms)	DDoS Attack	Q-Learning	45.0	AQL
+Response Time	Response Time (ms)	DDoS Attack	Random Testing	40.0	AQL
